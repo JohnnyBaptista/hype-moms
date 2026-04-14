@@ -13,7 +13,7 @@ A terminal UI for managing Hyprland monitor configurations. Toggle monitors on/o
 Build from source:
 
 ```sh
-git clone https://github.com/jp/hype-moms.git
+git clone https://github.com/JohnnyBaptista/hype-moms
 cd hype-moms
 go build -o hype-moms .
 ```
